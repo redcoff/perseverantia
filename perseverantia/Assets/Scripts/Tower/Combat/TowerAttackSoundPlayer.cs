@@ -9,7 +9,6 @@ public class TowerAttackSoundPlayer : MonoBehaviour
     
     void OnParticleTrigger()
     {
-        Debug.Log("fcking trigger");
         AttackSound.Play();
     }
 }
